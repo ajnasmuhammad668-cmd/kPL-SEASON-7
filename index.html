@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>KPL Season 7 | Player Registration</title>
+<style>
+:root{--gold:#d8ad55;--bg:#090909;--panel:#151515;--muted:#aaa}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:#fff;font-family:Arial,sans-serif}
+header{padding:28px 18px;text-align:center;background:linear-gradient(135deg,#080808,#292014);border-bottom:1px solid #5a4728}
+.badge{display:inline-block;border:1px solid var(--gold);color:var(--gold);padding:7px 13px;border-radius:30px;font-size:12px;letter-spacing:2px}
+h1{font-size:clamp(34px,9vw,58px);margin:18px 0 6px;color:var(--gold);letter-spacing:2px}
+header p{color:#ddd;margin:8px 0 0}.wrap{max-width:680px;margin:28px auto;padding:0 16px}
+.card{background:var(--panel);border:1px solid #4a3b22;border-radius:16px;padding:22px;box-shadow:0 12px 35px #000}
+h2{color:var(--gold);margin:0 0 18px}label{display:block;margin:15px 0 7px;color:#eee;font-size:14px}
+input,select{width:100%;padding:14px;border-radius:9px;border:1px solid #555;background:#0c0c0c;color:white;font-size:16px}
+button{width:100%;margin-top:20px;padding:15px;border:0;border-radius:9px;background:var(--gold);color:#111;font-weight:bold;font-size:16px}
+.note{font-size:12px;color:var(--muted);line-height:1.5;margin-top:14px}
+footer{text-align:center;color:#888;font-size:12px;padding:25px}
+</style></head>
+<body>
+<header><span class="badge">SEASON 7 • FOOTBALL TOURNAMENT</span><h1>KPL SEASON 7</h1><p>PLAYER REGISTRATION</p></header>
+<main class="wrap"><section class="card">
+<h2>Register as a Player</h2>
+<form id="regForm">
+<label for="name">Player name</label><input id="name" name="name" required placeholder="Enter your full name">
+<label for="college">Department / College / Team</label><input id="college" name="college" required placeholder="Enter department or team">
+<label for="position">Playing position</label><select id="position" name="position" required><option value="">Select position</option><option>Goalkeeper</option><option>Defender</option><option>Midfielder</option><option>Forward</option><option>All-rounder</option></select>
+<label for="phone">Phone number</label><input id="phone" name="phone" type="tel" required pattern="[0-9+() -]{7,18}" placeholder="Enter phone number">
+<label for="photo">Player photo</label><input id="photo" name="photo" type="file" accept="image/*" required>
+<button type="submit">Submit Registration</button>
+</form>
+<p class="note">Demo preview only: registrations are not yet sent to an online database. The online database and secure admin panel will be connected in the next setup step. Do not use this demo form for real registrations yet.</p>
+</section></main><footer>© KPL SEASON 7 • Official Player Registration</footer>
+<script>
+document.getElementById('regForm').addEventListener('submit',function(e){
+e.preventDefault();alert('This is a preview form. Online registration will be activated after database setup.');
+});
+</script></body></html>
